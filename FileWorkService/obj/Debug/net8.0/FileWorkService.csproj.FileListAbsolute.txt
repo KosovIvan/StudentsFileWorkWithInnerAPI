@@ -1,0 +1,14 @@
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\bin\Debug\net8.0\FileWorkService.exe
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\bin\Debug\net8.0\FileWorkService.deps.json
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\bin\Debug\net8.0\FileWorkService.runtimeconfig.json
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\bin\Debug\net8.0\FileWorkService.dll
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\bin\Debug\net8.0\FileWorkService.pdb
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.AssemblyInfoInputs.cache
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.AssemblyInfo.cs
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.csproj.CoreCompileInputs.cache
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.dll
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\refint\FileWorkService.dll
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.pdb
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\FileWorkService.genruntimeconfig.cache
+C:\Работа\Тестовые\Kaspersky\FileWorkService\FileWorkService\obj\Debug\net8.0\ref\FileWorkService.dll
